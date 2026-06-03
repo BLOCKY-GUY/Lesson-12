@@ -1,0 +1,59 @@
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #c15353;
+    padding: 70px 45px 40px 40px;
+    min-height: 1800px;
+}
+
+h1, h2 {
+    color: rgb(58, 58, 220);
+}
+
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #cb9393;
+    color: white;
+    padding: 15px 25px
+}
+
+.list-items {
+    background-color: rgb(212, 109, 109);
+    border: 2px solid darkblue;
+    padding: 10px;
+    margin: 7px;
+}
+
+.special-note {
+    position: relative;
+    left: 30px;
+    background-color: rgb(212, 109, 109);
+    padding: 10px 25px;
+}
+
+.pet-card {
+    position: relative;
+    background-color: rgb(212, 109, 109);
+    border: 2px solid darkblue;
+    padding: 10px 25px;
+}
+
+.badge {
+    position : absolute;
+    top: 8px;
+    right: 8px;
+    background-color: rgb(58, 58, 220);
+    color: white;
+    padding: 5px 10px;
+}
+
+.section-label {
+    position: sticky;
+    top: 55px;
+    background-color: darkBlue;
+    color: white;
+    padding: 10px 20px;
+    margin: 20px 0px 8px;
+}
